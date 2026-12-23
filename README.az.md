@@ -7,6 +7,16 @@
 [![Kod lisenziyası: MIT](https://img.shields.io/badge/kod%20lisenziyas%C4%B1-MIT-green.svg)](LICENSE)
 [![Data lisenziyası: CC BY 4.0](https://img.shields.io/badge/data%20lisenziyas%C4%B1-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA)
 
+> [!IMPORTANT]
+> **Bu repozitoriya köhnəlmiş ilk buraxılışdır: v0.1.0 (356 sual).** Kod, data və
+> nəticələr aşağıdakı rəqəmlər təkrarlana bilsin deyə dəyişdirilmir. Hazırkı buraxılış **v2.0.1, 1006 sual**:
+> [github.com/nihatgaribli/AZ-Eval-benchmark](https://github.com/nihatgaribli/AZ-Eval-benchmark)
+> və [Hugging Face Hub](https://huggingface.co/datasets/nihatgaribli/az-eval)
+> (DOI [10.5281/zenodo.22695091](https://doi.org/10.5281/zenodo.22695091)). Hub nüsxəsi
+> artıq v2.0.1-dir və bu repozitoriyadakı `data/az_eval_v0.jsonl` ilə üst-üstə düşmür;
+> 356 suallıq dəst [10.5281/zenodo.22050777](https://doi.org/10.5281/zenodo.22050777)
+> ünvanında arxivdədir.
+
 Azərbaycan dili üçün açıq LLM qiymətləndirmə dəsti. İngiliscə sənədləşdirmə və tam nəticələr: [README.md](README.md).
 
 **Status:** bütün boru xətti hazırdır və test olunub — yığım, əl yoxlaması,

@@ -7,6 +7,17 @@
 [![Code license: MIT](https://img.shields.io/badge/code%20license-MIT-green.svg)](LICENSE)
 [![Data license: CC BY 4.0](https://img.shields.io/badge/data%20license-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA)
 
+> [!IMPORTANT]
+> **This repository is the superseded first release, v0.1.0 (356 items).** Its code, data and
+> results are kept unchanged so that the numbers below stay reproducible. The current release, **v2.0.1
+> with 1,006 items**, lives at
+> [github.com/nihatgaribli/AZ-Eval-benchmark](https://github.com/nihatgaribli/AZ-Eval-benchmark)
+> and on the [Hugging Face Hub](https://huggingface.co/datasets/nihatgaribli/az-eval)
+> (DOI [10.5281/zenodo.22695091](https://doi.org/10.5281/zenodo.22695091)). The Hub copy
+> now serves v2.0.1, so it no longer matches `data/az_eval_v0.jsonl` in this repository;
+> the 356-item set is archived at
+> [10.5281/zenodo.22050777](https://doi.org/10.5281/zenodo.22050777).
+
 An open parallel Azerbaijani–English benchmark for evaluating multilingual language
 models, together with the evaluation pipeline that produced it.
 
